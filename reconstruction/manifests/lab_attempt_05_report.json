@@ -1,0 +1,18 @@
+{
+  "attempt": "attempt_05_colmap_dense_tsdf",
+  "source_video": "C:\\Users\\25beevdt025\\Documents\\techfest\\lab.mp4",
+  "source_video_sha256": "fe469eb91eca4048ccd5871fb8151efd9955ddd0390c8c52d17163a0a4472553",
+  "colmap_registered_frames": 115,
+  "total_extracted_frames": 382,
+  "fused_frames": 115,
+  "colmap_points3d": 6712,
+  "colmap_mean_reproj_error_px": 0.6355,
+  "outward_vs_return_floor_diff_model_units": 0.1372,
+  "voxel_length_m": 0.016,
+  "vertices": 243520,
+  "triangles": 449999,
+  "glb_path": "C:\\Users\\25beevdt025\\Desktop\\FORGE\\new\\lab_verified_20261130_0152\\attempt_05_colmap_dense_tsdf\\room_photographic_model.glb",
+  "glb_size_bytes": 86407252,
+  "glb_sha256": "8501e7b0cc0662780dcc51bbd74bb876f6494124062271c92c738f412ad99891",
+  "total_sec": 347.63
+}

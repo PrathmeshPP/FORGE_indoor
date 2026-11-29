@@ -57,9 +57,9 @@ export const App: React.FC = () => {
     autoRotate: false,
   });
 
-  // Desert Road candidates for comparison
-  const candA = scenes.find((s) => s.id === 'desert_road_candidate_a') || scenes[1];
-  const candB = scenes.find((s) => s.id === 'desert_road_candidate_b') || scenes[2];
+  // Indoor candidates for comparison
+  const candA = scenes.find((s) => s.id === 'b314_verified_attempt02') || scenes[0];
+  const candB = scenes.find((s) => s.id === 'lab_verified_attempt05') || scenes[1];
 
   // Select scene handler
   const handleSelectScene = (scene: SceneEntry) => {

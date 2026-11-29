@@ -1,0 +1,17 @@
+{
+  "attempt": "attempt_02_pointtrinet",
+  "source_video": "C:\\Users\\25beevdt025\\Downloads\\WhatsApp Video 2026-11-01 at 19.10.43.mp4",
+  "source_video_sha256": "de9ae93a43cb15eaa62339d159d920592439d827a587851c1ed45b5d42052454",
+  "base_meshing_method": "open3d_scalable_tsdf_volume_global",
+  "neural_repair_method": "pointtrinet_local_gap_repair",
+  "baseline_vertices": 141062,
+  "baseline_triangles": 266387,
+  "added_pointtrinet_triangles": 4121,
+  "final_vertices": 144912,
+  "final_triangles": 270508,
+  "pointtrinet_peak_vram_mb": 32.08,
+  "glb_path": "C:\\Users\\25beevdt025\\Desktop\\FORGE\\new\\b314_verified_20261129_2132\\attempt_02_pointtrinet\\room_photographic_model.glb",
+  "glb_size_bytes": 51525096,
+  "glb_sha256": "a57278a96e395cdfb646fdc32559f0895c362caa26e454dee9637149d5ec8f77",
+  "total_sec": 261.64
+}

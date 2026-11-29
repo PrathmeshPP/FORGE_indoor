@@ -84,7 +84,7 @@ export const SceneLibrary: React.FC<SceneLibraryProps> = ({
           onClick={onStartComparison}
         >
           <Columns size={16} />
-          <span>Compare Desert Road A vs B</span>
+          <span>Compare B-314 vs Lab</span>
         </button>
       </div>
     </aside>
