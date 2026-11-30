@@ -1,7 +1,7 @@
 # F.O.R.G.E. — Fast, Optimised Reconstruction for Geometric Environments (Techfest IIT Bombay, Namma Space Round 2)
 
 > **Judge Quick Links**
-> - **Open the live walkthrough:** `[PENDING_VERCEL_DEPLOY]` *(direct B-314: `[PENDING_VERCEL_DEPLOY]/?scene=b314_verified_attempt02`)*
+> - **Open the live walkthrough:** https://forge-indoor-pvoe.vercel.app/ *(deployed from `PrathmeshPP/FORGE_indoor/tree/main`; full F.O.R.G.E. Explorer B-314 default build is on [`round_2`](https://github.com/PrathmeshPP/FORGE_indoor/tree/round_2))*
 > - **Watch the demo:** `[PENDING_TEAM_DEMO_VIDEO_URL]` *(see [video/README.txt](video/README.txt))*
 > - **Read the abstract and SOP:** [Abstract_[PENDING_TEAM_ID].pdf](Abstract_%5BPENDING_TEAM_ID%5D.pdf) *(Draft — Team ID & member details pending)*
 > - **View raw captures:** [raw_capture/capture_log.csv](raw_capture/capture_log.csv) & [raw_capture/README.txt](raw_capture/README.txt)
