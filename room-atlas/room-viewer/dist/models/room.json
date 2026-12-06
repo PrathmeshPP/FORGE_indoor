@@ -1,0 +1,30 @@
+{
+  "name": "Room photographic model4",
+  "parts": [
+    "room-0.bin",
+    "room-1.bin",
+    "room-2.bin",
+    "room-3.bin",
+    "room-4.bin",
+    "room-5.bin",
+    "room-6.bin",
+    "room-7.bin"
+  ],
+  "width": 210,
+  "depth": 328,
+  "cell": 0.006395365967398027,
+  "origin": [
+    -0.6617194858155455,
+    -1.2825414982400145
+  ],
+  "floor": -0.2830055024371379,
+  "ceiling": 0.3309496304330727,
+  "triangles": 112913,
+  "spawn": [
+    -0.20764850213028557,
+    0.05466982064147796,
+    -0.27846904135852424
+  ],
+  "byteLength": 64101604,
+  "sha256": "6d37c5626672ad083fb3b579f97684cbccf6d3bae71873ee47b97091e0de0a8d"
+}

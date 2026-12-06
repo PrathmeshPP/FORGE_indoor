@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "corridor",
+    "name": "Corridor",
+    "driveId": "1IsloUK107UKJfIXNAKZtSefQYfnMAnHo",
+    "sha256": "7491c09858a4b4ee6a49fe28373376e6d823253d8fecf58dcc2e759385fd573a",
+    "bytes": 72160568,
+    "parts": [
+      "part-0.bin",
+      "part-1.bin",
+      "part-2.bin",
+      "part-3.bin",
+      "part-4.bin",
+      "part-5.bin",
+      "part-6.bin",
+      "part-7.bin",
+      "part-8.bin"
+    ]
+  },
+  {
+    "slug": "electronics-lab",
+    "name": "Electronics Lab",
+    "driveId": "1Va3wr2wyW533kuPwbWJB2BXQ866m1p6c",
+    "sha256": "fa15e8d11988506d482c9e53f7b349dfbc12712a6f73695cb33a753983dc7788",
+    "bytes": 76986268,
+    "parts": [
+      "part-0.bin",
+      "part-1.bin",
+      "part-2.bin",
+      "part-3.bin",
+      "part-4.bin",
+      "part-5.bin",
+      "part-6.bin",
+      "part-7.bin",
+      "part-8.bin",
+      "part-9.bin"
+    ]
+  },
+  {
+    "slug": "lab",
+    "name": "Lab",
+    "driveId": "1rIcCMmgXWq6MgoGC6zXstcz8SztyjyAQ",
+    "sha256": "946822fa38a5b4c9dfc8b444c13f6392ac02f4f0dd7c22f7ca913d905dc19740",
+    "bytes": 57665852,
+    "parts": [
+      "part-0.bin",
+      "part-1.bin",
+      "part-2.bin",
+      "part-3.bin",
+      "part-4.bin",
+      "part-5.bin",
+      "part-6.bin"
+    ]
+  },
+  {
+    "slug": "room-314",
+    "name": "Room 314",
+    "driveId": "1yeg8IYsJVw_mgiGrROMBpPp1qrnPjhAa",
+    "sha256": "d086a1581b3d532af9fe1adfe75a2e480ec41371d6284394de6660e3f68fa074",
+    "bytes": 85755980,
+    "parts": [
+      "part-0.bin",
+      "part-1.bin",
+      "part-2.bin",
+      "part-3.bin",
+      "part-4.bin",
+      "part-5.bin",
+      "part-6.bin",
+      "part-7.bin",
+      "part-8.bin",
+      "part-9.bin",
+      "part-10.bin"
+    ]
+  },
+  {
+    "slug": "room-316",
+    "name": "Room 316",
+    "driveId": "1XTvzpVSt_rKjW4j2Ym1UMe_QvvF0SmDn",
+    "sha256": "6a7158393d23d0b06722f66f1876bc62c12066be8f3c2219246d4dc832545a0b",
+    "bytes": 64101524,
+    "parts": [
+      "part-0.bin",
+      "part-1.bin",
+      "part-2.bin",
+      "part-3.bin",
+      "part-4.bin",
+      "part-5.bin",
+      "part-6.bin",
+      "part-7.bin"
+    ]
+  }
+]

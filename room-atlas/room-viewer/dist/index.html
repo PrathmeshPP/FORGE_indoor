@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171b19"><title>Room Atlas</title><link rel="stylesheet" href="style.css"></head>
+<body class="choosing"><header><div class="brand"><span class="mark" aria-hidden="true">◈</span>Room Atlas</div><span class="divider"></span><span class="header-label">Spatial viewer</span><button id="library" hidden>Change model</button><button id="fullscreen">Full screen</button></header>
+<main><section id="chooser" aria-labelledby="chooseTitle"><div class="chooser-inner"><h1 id="chooseTitle">Open a 3D model</h1><div class="choices"><button class="choice" id="upload"><strong>Upload a model</strong><span>PLY, OBJ, STL, GLB, glTF or FBX</span></button><button class="choice" id="shared"><strong>Room 04</strong><span>Explore the photographic room scan</span></button></div><p>Drop your model here or select it with its textures, material files and buffers.</p><input id="files" type="file" multiple hidden accept=".ply,.obj,.stl,.glb,.gltf,.fbx,.mtl,.bin,image/*"><p id="message" role="status"></p></div></section>
+<div id="aim" hidden aria-hidden="true">+</div><button id="exitLook" hidden>Exit look mode</button><canvas id="scene" aria-label="Photographic room. Drag to look around." tabindex="0"></canvas>
+<section class="identity"><small>ROOM VIEWER</small><h1>Room 04</h1><button id="placesToggle" aria-expanded="false" aria-controls="placesPanel">Find a place</button></section>
+
+<section id="placesPanel" aria-labelledby="placesTitle" hidden>
+  <div class="panel-title"><h2 id="placesTitle">Places</h2><button id="placesClose" aria-label="Close places">×</button></div>
+  <div id="placeSearch">
+    <label for="placeQuery">Search this model</label>
+    <input type="search" id="placeQuery" placeholder="Name or object type" autocomplete="off">
+    <ul id="placeResults" aria-label="Matching places"></ul>
+    <button id="placeAdd">Add a place</button>
+  </div>
+  <form id="placeForm" hidden>
+    <label for="placeName">Place name</label>
+    <input id="placeName" maxlength="60" required autocomplete="off">
+    <p id="pinHint">Click a surface in the model or use your current position.</p>
+    <button type="button" id="pinHere">Use my position</button>
+    <div class="place-actions"><button type="submit" id="pinSave" disabled>Save place</button><button type="button" id="pinCancel">Cancel</button></div>
+  </form>
+  <div id="routeInfo" role="status" aria-live="polite"></div>
+  <div class="place-actions" id="routeActions" hidden><button id="routeFollow">Follow route</button><button id="routeClear">Clear route</button></div>
+</section>
+
+<aside><div class="panel-title"><h2>Floor plan</h2><button id="planToggle" aria-expanded="true" aria-controls="planBody" aria-label="Collapse floor plan">−</button></div><div id="planBody"><canvas id="map" width="280" height="200" aria-label="Live floor plan showing your position"></canvas><div class="legend"><i></i>Your position</div></div></aside>
+<div class="tools"><div class="brightness"><label for="light">Brightness</label><output id="amount" for="light">100%</output><input id="light" type="range" min="35" max="200" value="100"></div><button id="reset" title="Reset position (R)">↺ &nbsp; Reset view</button></div>
+<div class="touch" aria-label="Movement controls"><button data-key="KeyW">Forward</button><button data-key="KeyS">Back</button><button data-key="KeyA">Left</button><button data-key="KeyD">Right</button><button data-key="KeyE">Up</button><button data-key="KeyQ">Down</button></div>
+</main><footer><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><kbd>E</kbd> Up <kbd>Q</kbd> Down</span><span>Click to look · Esc to release</span><span id="state" role="status"></span></footer>
+<script src="vendor/three/three.min.js"></script><script src="vendor/three/GLTFLoader.js"></script><script src="vendor/three/fflate.min.js"></script><script src="vendor/three/MTLLoader.js"></script><script src="vendor/three/OBJLoader.js"></script><script src="vendor/three/PLYLoader.js"></script><script src="vendor/three/STLLoader.js"></script><script src="vendor/three/FBXLoader.js"></script><script src="detector.js"></script><script src="uploads.js"></script><script src="surfaces.js"></script><script src="planner.js"></script><script src="places.js"></script><script src="viewer.js"></script></body></html>
